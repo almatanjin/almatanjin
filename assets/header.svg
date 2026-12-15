@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Alma Tanjin, Full-Stack Developer from Chattogram, Bangladesh">
+<title>Alma Tanjin, Full-Stack Developer from Chattogram, Bangladesh</title>
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.fade{animation:fade .9s ease both}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.slide{animation:slide .6s ease both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 1s steps(1) infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes slide{from{opacity:0;transform:translateX(-12px)}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
+
+.b1{animation:d1 16s ease-in-out infinite alternate}
+.b2{animation:d2 19s ease-in-out infinite alternate}
+.b3{animation:d3 13s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(110px,40px)}}
+@keyframes d2{to{transform:translate(-140px,-30px)}}
+@keyframes d3{to{transform:translate(-70px,60px)}}
+.static{display:none}
+@media (prefers-reduced-motion: reduce){.typing{display:none}.static{display:inline}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="frame"><rect width="1000" height="300" rx="22"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1f2328" opacity="0.06"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+
+<linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="460" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#0969da"/><stop offset="0.5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="920 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="45"/></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<rect width="1000" height="300" fill="url(#dots)"/>
+
+<g filter="url(#blur)" opacity="0.10">
+<circle class="b1" cx="170" cy="50" r="120" fill="#0969da"/>
+<circle class="b2" cx="840" cy="270" r="140" fill="#0969da" opacity="0.55"/>
+<circle class="b3" cx="560" cy="30" r="90" fill="#0969da" opacity="0.45"/>
+</g>
+<text class="mono fade" x="62" y="82" font-size="15" fill="#59636e">// hello, world. I'm</text>
+<text class="sans rise" x="58" y="150" font-size="66" font-weight="800" letter-spacing="-1" fill="#1f2328" style="animation-delay:.2s">Alma Tanjin</text>
+<text class="mono" x="62" y="200" font-size="19" fill="#0969da">&gt;</text>
+<g class="typing"><clipPath id="c0"><rect x="86" y="176" width="0" height="34"><animate id="a0" attributeName="width" values="0;228.0;228.0;0" keyTimes="0;0.45;0.85;1" dur="3.1s" begin="0.9s;a3.end"/></rect></clipPath><text class="mono" clip-path="url(#c0)" x="86" y="200" font-size="19" fill="#1f2328" textLength="228.0" lengthAdjust="spacing">Full-Stack Developer</text><clipPath id="c1"><rect x="86" y="176" width="0" height="34"><animate id="a1" attributeName="width" values="0;421.8;421.8;0" keyTimes="0;0.45;0.85;1" dur="4.38s" begin="a0.end"/></rect></clipPath><text class="mono" clip-path="url(#c1)" x="86" y="200" font-size="19" fill="#1f2328" textLength="421.8" lengthAdjust="spacing">TypeScript · PHP · React.js · Laravel</text><clipPath id="c2"><rect x="86" y="176" width="0" height="34"><animate id="a2" attributeName="width" values="0;444.6;444.6;0" keyTimes="0;0.45;0.85;1" dur="4.53s" begin="a1.end"/></rect></clipPath><text class="mono" clip-path="url(#c2)" x="86" y="200" font-size="19" fill="#1f2328" textLength="444.6" lengthAdjust="spacing">Shipping for European clients, remotely</text><clipPath id="c3"><rect x="86" y="176" width="0" height="34"><animate id="a3" attributeName="width" values="0;513.0;513.0;0" keyTimes="0;0.45;0.85;1" dur="4.97s" begin="a2.end"/></rect></clipPath><text class="mono" clip-path="url(#c3)" x="86" y="200" font-size="19" fill="#1f2328" textLength="513.0" lengthAdjust="spacing">Spec-first with OpenSpec, test-first with TDD</text><rect class="blink" x="86" y="183" width="10" height="21" rx="2" fill="#0969da"><animate attributeName="x" values="86;314.0;314.0;86" keyTimes="0;0.45;0.85;1" dur="3.1s" begin="a0.begin"/><animate attributeName="x" values="86;507.8;507.8;86" keyTimes="0;0.45;0.85;1" dur="4.38s" begin="a1.begin"/><animate attributeName="x" values="86;530.6;530.6;86" keyTimes="0;0.45;0.85;1" dur="4.53s" begin="a2.begin"/><animate attributeName="x" values="86;599.0;599.0;86" keyTimes="0;0.45;0.85;1" dur="4.97s" begin="a3.begin"/></rect></g>
+<text class="mono static" x="86" y="200" font-size="19" fill="#1f2328">Full-Stack Developer</text>
+<circle cx="67" cy="246" r="5" fill="#0969da"/>
+<circle class="ping" cx="67" cy="246" r="5" fill="none" stroke="#0969da" stroke-width="2"/>
+<text class="sans fade" x="82" y="251" font-size="15" fill="#59636e" style="animation-delay:.5s">Chattogram, Bangladesh  ·  3.5+ years  ·  Building for European clients</text>
+<g class="fade" style="animation-delay:.4s">
+<rect x="590" y="50" width="362" height="200" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<line x1="590" y1="82" x2="952" y2="82" stroke="#d0d7de"/>
+<circle cx="610" cy="66" r="5.5" fill="#d0d7de"/><circle cx="628" cy="66" r="5.5" fill="#d0d7de"/><circle cx="646" cy="66" r="5.5" fill="#d0d7de"/>
+<text class="mono" x="771" y="70" font-size="12" fill="#59636e" text-anchor="middle">alma.ts</text>
+</g>
+<text class="mono slide" xml:space="preserve" x="612" y="114" font-size="13" style="animation-delay:0.70s"><tspan fill="#59636e">const </tspan><tspan fill="#1f2328">alma</tspan><tspan fill="#1f2328"> = {</tspan></text><text class="mono slide" xml:space="preserve" x="612" y="136" font-size="13" style="animation-delay:0.85s"><tspan fill="#1f2328">  role</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0969da">&quot;Full-Stack Developer&quot;</tspan><tspan fill="#1f2328">,</tspan></text><text class="mono slide" xml:space="preserve" x="612" y="158" font-size="13" style="animation-delay:1.00s"><tspan fill="#1f2328">  stack</tspan><tspan fill="#1f2328">: [</tspan><tspan fill="#0969da">&quot;TS&quot;</tspan><tspan fill="#1f2328">, </tspan><tspan fill="#0969da">&quot;PHP&quot;</tspan><tspan fill="#1f2328">, </tspan><tspan fill="#0969da">&quot;React.js&quot;</tspan><tspan fill="#1f2328">],</tspan></text><text class="mono slide" xml:space="preserve" x="612" y="180" font-size="13" style="animation-delay:1.15s"><tspan fill="#1f2328">  workflow</tspan><tspan fill="#1f2328">: [</tspan><tspan fill="#0969da">&quot;TDD&quot;</tspan><tspan fill="#1f2328">, </tspan><tspan fill="#0969da">&quot;OpenSpec&quot;</tspan><tspan fill="#1f2328">],</tspan></text><text class="mono slide" xml:space="preserve" x="612" y="202" font-size="13" style="animation-delay:1.30s"><tspan fill="#1f2328">  remote</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0969da">true</tspan><tspan fill="#1f2328">,</tspan></text><text class="mono slide" xml:space="preserve" x="612" y="224" font-size="13" style="animation-delay:1.45s"><tspan fill="#1f2328">};</tspan></text><rect class="blink" x="630.6" y="212" width="8" height="15" fill="#0969da"/>
+</g>
+<rect x="0.5" y="0.5" width="999" height="299" rx="21.5" fill="none" stroke="#d0d7de"/>
+</svg>

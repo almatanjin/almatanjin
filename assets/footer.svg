@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Thanks for stopping by. Let&#x27;s build something great together.">
+<title>Thanks for stopping by. Let&#x27;s build something great together.</title>
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.fade{animation:fade .9s ease both}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.slide{animation:slide .6s ease both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 1s steps(1) infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes slide{from{opacity:0;transform:translateX(-12px)}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
+.w1{animation:wave 12s linear infinite}
+.w2{animation:wave 8s linear infinite reverse}
+@keyframes wave{to{transform:translateX(-1000px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="frame"><rect width="1000" height="170" rx="22"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1f2328" opacity="0.06"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="wv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="0.5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da"/></linearGradient>
+<linearGradient id="hi" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="0.5" stop-color="#0969da"/><stop offset="1" stop-color="#0969da"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="170" fill="url(#bg)"/>
+<rect width="1000" height="170" fill="url(#dots)"/>
+<path class="w1" d="M0,128 Q62.5,112 125.0,128 T250.0,128 T375.0,128 T500.0,128 T625.0,128 T750.0,128 T875.0,128 T1000.0,128 T1125.0,128 T1250.0,128 T1375.0,128 T1500.0,128 T1625.0,128 T1750.0,128 T1875.0,128 T2000.0,128 T2125.0,128 T2250.0,128 V170 H0 Z" fill="url(#wv)" opacity="0.07"/>
+<path class="w2" d="M0,140 Q62.5,128 125.0,140 T250.0,140 T375.0,140 T500.0,140 T625.0,140 T750.0,140 T875.0,140 T1000.0,140 T1125.0,140 T1250.0,140 T1375.0,140 T1500.0,140 T1625.0,140 T1750.0,140 T1875.0,140 T2000.0,140 T2125.0,140 T2250.0,140 V170 H0 Z" fill="url(#wv)" opacity="0.12"/>
+<text class="mono fade" x="500" y="52" font-size="14" fill="#59636e" text-anchor="middle">// thanks for stopping by</text>
+<text class="sans rise" x="500" y="92" font-size="28" font-weight="800" fill="#1f2328" text-anchor="middle" style="animation-delay:.2s">Let's build something great together.</text>
+</g>
+<rect x="0.5" y="0.5" width="999" height="169" rx="21.5" fill="none" stroke="#d0d7de"/>
+</svg>
